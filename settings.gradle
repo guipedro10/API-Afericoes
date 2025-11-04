@@ -1,1 +1,8 @@
-rootProject.name = 'application'
+pluginManagement {
+    repositories {
+        gradlePluginPortal() 
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'API-Afericoes'
